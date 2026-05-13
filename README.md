@@ -5,6 +5,8 @@
 AI Dugout is a multimodal, real-time "Second-Screen" experience designed to turn passive sports fans into tactical participants. Built on the **Gemini 2.5 Flash** architecture, it provides sub-second reasoning and vision capabilities to keep up with the lightning-fast pace of IPL 2026.
 
 ---
+## 🚀 CLOUD RUN
+LIVE DEMO: [https://ai-dugout-74863738813.asia-northeast1.run.app/]
 
 ## 🚀 Key Features
 
