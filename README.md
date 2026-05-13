@@ -6,7 +6,7 @@ AI Dugout is a multimodal, real-time "Second-Screen" experience designed to turn
 
 ---
 ## 🚀 CLOUD RUN
-LIVE DEMO: [https://ai-dugout-74863738813.asia-northeast1.run.app/]
+LIVE DEMO: [https://ai-dugout-74863738813.asia-northeast1.run.app]
 
 ## 🚀 Key Features
 
