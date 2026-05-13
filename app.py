@@ -117,11 +117,23 @@ st.markdown("<h1>🏏 THE AI DUGOUT 2026</h1>", unsafe_allow_html=True)
 st.markdown("<p style='color: #00f2ff;'>LIVE FROM KYOTO WEST BLOCK | MAY 13, 2026</p>", unsafe_allow_html=True)
 
 # Sidebar for Context
+# Sidebar for REAL-TIME Match Context (IPL 2026: KKR vs RCB)
 with st.sidebar:
-    st.header("🏆 2026 Standings")
-    st.code("1. Gujarat Titans (16 pts)\n2. RCB (14 pts)\n3. SRH (14 pts)\n4. KKR (10 pts)")
-    st.info("TONIGHT: KKR vs RCB (Raipur)\nStatus: Rain Delay (Covers coming off!)")
-    st.progress(0.85, text="Hype Level: 85%")
+    st.header("🏆 Live Match Status")
+    # Updated for the May 13/14 Raipur Clash
+    st.markdown("### **KKR vs RCB**")
+    st.info("""
+    **KKR:** 178/6 (20.0 Ov)
+    **RCB:** 152/3 (16.2 Ov)
+    **Target:** 179 (Needed: 27 from 22 balls)
+    """)
+    
+    # Win Probability updated for a tense finish
+    st.progress(0.82, text="Win Probability: 82% (RCB is Cooking! 🔥)")
+    
+    st.divider()
+    st.caption("📍 Venue: Raipur (SVNS Stadium)")
+    st.caption("⛈️ Status: Post-Rain Delay (Full 20 Overs)")
 
 # FEATURE TABS
 tab1, tab2, tab3, tab4 = st.tabs(["🔥 TACTICS", "📈 AURA CHECK", "💀 ROAST", "📸 VISION"])
